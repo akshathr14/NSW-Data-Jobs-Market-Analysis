@@ -84,3 +84,5 @@ SELECT
     round(100.0 * (nov_2026 - nov_2019) / nov_2019, 1) AS pct_vs_2019,
     round(100.0 * (nov_2026 - nov_2022) / nov_2022, 1) AS pct_vs_2022
 FROM nov;
+
+
