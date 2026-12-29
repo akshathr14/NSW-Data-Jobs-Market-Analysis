@@ -2,7 +2,7 @@
 
 ## Problem
 
-As a Master of Data Science student looking for data roles in Sydney, the job market feels difficult to crack and I wanted to verify that with actual numbers.
+I am a Master of Data Science student looking for data roles in Sydney. The job market feels difficult to crack and I wanted to verify that with actual numbers.
 
 This project asks three questions:
 
